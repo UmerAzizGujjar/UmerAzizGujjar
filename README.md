@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi, I'm Umer Aziz 👋
+# Hey, I'm Umer Aziz ⚡
 
-### Software Engineer | Python (Django) & MERN Stack | AI-Curious Builder
+### Software Engineer | Python (Django) & MERN Stack | Building AI-powered things that actually work
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-umeraziz--portfolio.vercel.app-1f4e79?style=for-the-badge&logo=vercel&logoColor=white)](https://umeraziz-portfolio.vercel.app)
 [![Email](https://img.shields.io/badge/Email-umerazizgujjar009%40gmail.com-1f4e79?style=for-the-badge&logo=gmail&logoColor=white)](mailto:umerazizgujjar009@gmail.com)
@@ -12,15 +12,18 @@
 
 ---
 
-### 🧭 About Me
+### ⚡ About Me
 
-- 🎓 BS Software Engineering, Superior University, Lahore (2022–2026) — **CGPA 3.4**
-- 🏆 HEC National Skills Competency Test (NSCT) — **93.3 percentile**
-- 💼 Software Development Intern, working on back-end modules for an enterprise ERP/HMIS system (C#, ASP.NET, SQL Server)
+I like taking something that sounds complicated — an AI call agent that understands *tone*, a job portal with real auth, a hospital system with a working GUI — and just... building it. Not the tutorial version. The real one, with the messy edge cases included.
+
 - 🧠 Led a 3-member team as Group Leader on **GenCal AI**, an emotion-aware conversational AI call agent (my Final Year Project)
-- 🌐 Comfortable across multiple stacks — **Python/Django**, **MERN**, and **C#/.NET**
-- 🔐 Long-standing interest in cybersecurity — actively building skills in **bug bounty hunting**
-- 🚀 Take on freelance, AI-assisted full-stack projects on the side
+- 💼 Currently a Software Development Intern, shipping back-end features on a live enterprise ERP system
+- 🏆 Scored in the **93.3 percentile** on the HEC National Skills Competency Test
+- 🕵️ On the side, I'm getting into **bug bounty hunting** — breaking things is apparently a valid career path
+- 🔁 I move between **Python/Django** and the **MERN stack** depending on what the problem actually needs, not what's trendy
+- 📦 I also freelance — AI-assisted full-stack builds, shipped fast, shipped right
+
+If it involves untangling a weird bug at 1am or figuring out why an AI model is confidently wrong, I'm probably enjoying myself.
 
 ---
 
@@ -75,7 +78,7 @@
 **🤖 [GenCal AI](https://gencal-ai-theta.vercel.app)**
 Emotion-aware conversational AI call agent — Final Year Project.
 Speech-to-text (Whisper), intent & emotion detection, AI response generation, and text-to-speech, with a Django back-end and Next.js front-end.
-Led a 3-member team as Group Leader through design, build, and delivery.
+Led a 3-member team as Group Leader on this one, start to finish.
 
 `Django` `Next.js` `PyTorch` `PostgreSQL` `Whisper STT`
 
@@ -117,7 +120,7 @@ Desktop hospital management application in Java — OOP-driven architecture, fil
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=UmerAzizGujjar&show_icons=true&theme=default&hide_border=true&count_private=true" alt="Umer's GitHub stats" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=UmerAzizGujjar&hide_border=true" alt="Umer's GitHub streak" height="165"/>
+<img src="https://streak-stats.demolab.com?user=UmerAzizGujjar&hide_border=true" alt="Umer's GitHub streak" height="165"/>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UmerAzizGujjar&layout=compact&hide_border=true" alt="Top languages" height="165"/>
 
