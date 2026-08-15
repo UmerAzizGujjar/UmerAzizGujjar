@@ -16,10 +16,8 @@
 
 I like taking something that sounds complicated — an AI call agent that understands *tone*, a job portal with real auth, a hospital system with a working GUI — and just... building it. Not the tutorial version. The real one, with the messy edge cases included.
 
-- 🧠 Led a 3-member team as Group Leader on **GenCal AI**, an emotion-aware conversational AI call agent (my Final Year Project)
 - 💼 Currently a Software Development Intern, shipping back-end features on a live enterprise ERP system
 - 🏆 Scored in the **93.3 percentile** on the HEC National Skills Competency Test
-- 🕵️ On the side, I'm getting into **bug bounty hunting** — breaking things is apparently a valid career path
 - 🔁 I move between **Python/Django** and the **MERN stack** depending on what the problem actually needs, not what's trendy
 - 📦 I also freelance — AI-assisted full-stack builds, shipped fast, shipped right
 
