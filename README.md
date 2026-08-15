@@ -1,18 +1,15 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=1F4E79&center=true&vCenter=true&random=false&width=600&height=60&lines=Hey%2C+I'm+Umer+Aziz+%F0%9F%9A%80;Software+Engineer;Full-Stack+Developer;AI+Enthusiast" alt="Typing SVG" />
+  <!-- Animated Header -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&duration=3000&pause=1000&color=1F4E79&center=true&vCenter=true&random=false&width=600&height=70&lines=Hey%2C+I'm+Umer+Aziz+%F0%9F%91%8B;Software+Engineer;Full-Stack+Developer;AI+Enthusiast" alt="Typing SVG" />
   
   <br/>
   
-  <p>
-    <b>Software Engineer</b> · <b>Python (Django)</b> & <b>MERN Stack</b> · <b>AI-Powered Solutions</b>
-  </p>
+  <!-- Animated Subtitle -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=18&duration=4000&pause=1500&color=6C7A89&center=true&vCenter=true&random=false&width=500&height=30&lines=Building+things+that+actually+work;Not+just+the+tutorial+version" alt="Subtitle" />
   
-  <p>
-    <i>Building things that actually work — not just the tutorial version.</i>
-  </p>
-  
-  <br/>
-  
+  <br/><br/>
+
+  <!-- Social Badges -->
   <a href="https://umeraziz-portfolio.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-1f4e79?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
@@ -33,11 +30,14 @@
 
 ## 💡 About Me
 
+<!-- Animated "About Me" header -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1F4E79&vCenter=true&random=false&width=200&height=40&lines=👨‍💻+About+Me" alt="About Me animated" />
+
 I'm a **Software Engineer** who thrives at the intersection of back-end engineering and AI. Whether it's building an emotion-aware conversational AI agent, architecting a full-stack job portal, or shipping production features on an enterprise ERP system — I take messy, complex problems and turn them into clean, functional solutions.
 
 - 💼 **Currently:** Software Development Intern — shipping back-end features on a live enterprise ERP system  
 - 🏆 **Achievement:** Scored in the **93.3 percentile** on the HEC National Skills Competency Test  
-- 🔁 **Stack Agnostics:** I move between **Python/Django** and **MERN** based on what the problem demands, not what's trendy  
+- 🔁 **Stack Agnostic:** I move between **Python/Django** and **MERN** based on what the problem demands  
 - 📦 **Freelance:** Full-stack builds with AI-integration, shipped fast and right  
 
 > *If it involves untangling a weird bug at 1 AM or figuring out why an AI model is confidently wrong, I'm probably enjoying myself.*
@@ -47,6 +47,11 @@ I'm a **Software Engineer** who thrives at the intersection of back-end engineer
 ---
 
 ## 🛠️ Tech Stack
+
+<!-- Animated Stack header -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1F4E79&vCenter=true&random=false&width=250&height=40&lines=⚙️+Tech+Stack" alt="Tech Stack animated" />
+
+<br/>
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -86,6 +91,11 @@ I'm a **Software Engineer** who thrives at the intersection of back-end engineer
 ---
 
 ## 🚀 Featured Projects
+
+<!-- Animated Projects header -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1F4E79&vCenter=true&random=false&width=300&height=40&lines=📂+Featured+Projects" alt="Featured Projects animated" />
+
+<br/>
 
 <table>
   <tr>
@@ -162,7 +172,13 @@ I'm a **Software Engineer** who thrives at the intersection of back-end engineer
 
 ## 📊 GitHub Stats
 
+<!-- Animated Stats header -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1F4E79&vCenter=true&random=false&width=250&height=40&lines=📈+GitHub+Stats" alt="Stats animated" />
+
+<br/>
+
 <div align="center">
+  <!-- These URLs use the reliable vercel.app service – if they fail, your username might be incorrect or the service is down temporarily -->
   <img src="https://github-readme-stats.vercel.app/api?username=UmerAzizGujjar&show_icons=true&theme=default&hide_border=true&count_private=true&bg_color=ffffff&title_color=1f4e79&icon_color=1f4e79&text_color=333333" alt="Umer's GitHub stats" height="165" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=UmerAzizGujjar&hide_border=true&background=ffffff&stroke=1f4e79&ring=1f4e79&fire=1f4e79&currStreakNum=333333&sideNums=1f4e79&currStreakLabel=1f4e79&sideLabels=1f4e79&dates=333333" alt="Umer's GitHub streak" height="165" />
 </div>
@@ -173,9 +189,17 @@ I'm a **Software Engineer** who thrives at the intersection of back-end engineer
 
 <br/>
 
+<!-- Animated Activity Graph – a smooth, animated contribution chart -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=UmerAzizGujjar&theme=react&bg_color=ffffff&color=1f4e79&line=1f4e79&point=1f4e79&area=true&hide_border=true" alt="GitHub Activity Graph" width="100%" />
+
+<br/>
+
 ---
 
 ## 🌱 Currently Focused On
+
+<!-- Animated Focus header -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1F4E79&vCenter=true&random=false&width=300&height=40&lines=🌱+Currently+Focused+On" alt="Focus animated" />
 
 - 💻 Deepening **C#/ASP.NET/SQL Server** back-end skills as a Software Development Intern  
 - 📚 Sharpening **SQL, math, and DSA fundamentals** through structured LeetCode practice  
