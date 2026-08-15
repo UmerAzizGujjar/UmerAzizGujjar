@@ -117,13 +117,12 @@ Desktop hospital management application in Java — OOP-driven architecture, fil
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=UmerAzizGujjar&show_icons=true&theme=default&hide_border=true&count_private=true" alt="Umer's GitHub stats" height="165"/>
+<img src="https://github-stats-extended.vercel.app/api?username=UmerAzizGujjar&show_icons=true&theme=default&hide_border=true&count_private=true" alt="Umer's GitHub stats" height="165"/>
 <img src="https://streak-stats.demolab.com?user=UmerAzizGujjar&hide_border=true" alt="Umer's GitHub streak" height="165"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UmerAzizGujjar&layout=compact&hide_border=true" alt="Top languages" height="165"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=UmerAzizGujjar&layout=compact&hide_border=true" alt="Top languages" height="165"/>
 
 </div>
-
 ---
 
 ### 🌱 Currently
