@@ -155,7 +155,6 @@ I'm a **Software Engineer** who thrives at the intersection of back-end engineer
 - 💻 Deepening **C#/ASP.NET/SQL Server** back-end skills as a Software Development Intern
 - 📚 Sharpening **SQL, math, and DSA fundamentals** through structured LeetCode practice
 - 🤖 Building toward a career in **AI-adjacent back-end engineering**
-- 🛡️ Exploring **bug bounty hunting** as a cybersecurity skill track
 
 <br/>
 
