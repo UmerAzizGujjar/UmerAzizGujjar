@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero.png" />
-  <img src="./assets/hero.webp" width="100%" alt="Umer Aziz. I connect lab analyzers to hospital systems: samples go to the analyzer, results travel to the LIS and on to the hospital ERP as HL7 messages." />
-</picture>
+<img src="./assets/hero.webp" width="100%" alt="Umer Aziz. I connect lab analyzers to hospital systems: samples go to the analyzer, results travel to the LIS and on to the hospital ERP as HL7 messages." />
 
 I'm an ERP developer at Vision Plus Technology in Lahore, working on HL7 / ASTM lab integration, LIS and hospital ERP.
 
