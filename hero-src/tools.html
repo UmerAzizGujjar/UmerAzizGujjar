@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="/nm/@fontsource/ibm-plex-sans/600.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 1200px; height: 260px; overflow: hidden; background: #0B1220; color: #EAF2F8; font-family: 'IBM Plex Sans'; }
+  .row { position: absolute; display: flex; white-space: nowrap; }
+  .chip { width: 300px; padding-right: 20px; }
+  .chip div { display: flex; align-items: center; gap: 18px; height: 92px; padding: 0 16px; background: #152238; border-radius: 16px; font-size: 27px; font-weight: 600; }
+  .chip i { display: grid; place-items: center; width: 62px; height: 62px; background: #EAF2F8; border-radius: 12px; flex: none; }
+  .chip img { width: 46px; height: 46px; }
+  /* Rows fade out at both ends. */
+  body::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #0B1220, transparent 12%, transparent 88%, #0B1220); }
+</style>
+</head>
+<body>
+<div class="row" style="top: 28px"></div>
+<div class="row" style="top: 140px"></div>
+<script type="module">
+const ICON = (name, variant = 'original') => `/nm/devicon/icons/${name}/${name}-${variant}.svg`;
+const ROWS = [
+  [['C#', ICON('csharp')], ['ASP.NET Core', ICON('dotnetcore')], ['SQL Server', ICON('microsoftsqlserver')], ['Node.js', ICON('nodejs')], ['Django', ICON('django', 'plain')]],
+  [['React', ICON('react')], ['JavaScript', ICON('javascript')], ['MongoDB', ICON('mongodb')], ['Python', ICON('python')], ['Git', ICON('git')]],
+];
+const rows = [...document.querySelectorAll('.row')];
+rows.forEach((row, r) => {
+  // Three copies, so the loop has no visible seam.
+  row.innerHTML = [0, 1, 2].flatMap(() => ROWS[r]).map(([name, src]) => `<span class="chip"><div><i><img src="${src}" alt=""></i>${name}</div></span>`).join('');
+});
+const SET = 5 * 300;
+window.draw = (p) => {
+  rows[0].style.left = (-p * SET) + 'px';
+  rows[1].style.left = (p * SET - SET) + 'px';
+};
+await document.fonts.load('600 27px "IBM Plex Sans"');
+await Promise.all([...document.images].map(i => i.decode()));
+window.draw(0);
+window.ready = true;
+</script>
+</body>
+</html>

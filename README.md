@@ -1,28 +1,20 @@
 <img src="./assets/hero.webp" width="100%" alt="Umer Aziz. I connect lab analyzers to hospital systems: samples go to the analyzer, results travel to the LIS and on to the hospital ERP as HL7 messages." />
 
-I'm an ERP developer at Vision Plus Technology in Lahore, working on HL7 / ASTM lab integration, LIS and hospital ERP.
+<img src="./assets/about.png" width="100%" alt="I'm an ERP developer at Vision Plus Technology in Lahore, working on HL7 / ASTM lab integration, LIS and hospital ERP. BS Software Engineering, Superior University." />
 
-[Portfolio](https://umeraziz-portfolio.vercel.app) | [Email me](mailto:umerazizgujjar009@gmail.com)
+<p align="center">
+  <a href="https://umeraziz-portfolio.vercel.app"><img src="./assets/portfolio.png" height="40" alt="View my portfolio" /></a>
+  &nbsp;
+  <a href="mailto:umerazizgujjar009@gmail.com"><img src="./assets/email.png" height="40" alt="Email me" /></a>
+</p>
 
 ## What I build
 
-| Area | What it covers |
-|---|---|
-| **Lab integration** | HL7 / ASTM analyzer integration for hospital LIS and ERP systems in Pakistan, including Central Park Hospital and Amreek Lab |
-| **Lab management** | Registration, billing, sample tracking, results, verification and reports, across multiple branches |
-| **Clinic and hospital software** | Patients, appointments, billing, roles and reports |
-| **Web apps** | React, Node.js, ASP.NET Core, Django and REST APIs |
+<img src="./assets/build.webp" width="100%" alt="What I build. Lab integration: HL7 / ASTM analyzer integration for hospital LIS and ERP, including Central Park Hospital and Amreek Lab. Lab management: registration, billing, sample tracking, results, verification and reports across multiple branches. Clinic and hospital software: patients, appointments, billing, roles and reports. Web apps: React, Node.js, ASP.NET Core, Django and REST APIs." />
 
 ## Tools I use
 
-| Layer | Tools |
-|---|---|
-| **Integration** | HL7, ASTM, REST APIs |
-| **Backend** | C#, ASP.NET Core, Node.js, Django, Python |
-| **Frontend** | React, JavaScript |
-| **Data** | SQL Server, MongoDB |
-
-I studied BS Software Engineering at Superior University.
+<img src="./assets/tools.webp" width="100%" alt="C#, ASP.NET Core, SQL Server, Node.js, Django, React, JavaScript, MongoDB, Python and Git" />
 
 ## My year on GitHub
 

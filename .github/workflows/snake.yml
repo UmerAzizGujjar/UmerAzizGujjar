@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: "0 */12 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/snake.yml']
 jobs:
   generate:
     permissions:
@@ -15,8 +18,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
+            dist/snake.svg?color_snake=#2EE6A8&color_dots=#152238,#14533f,#1b8a66,#22b886,#2ee6a8
+            dist/snake-dark.svg?color_snake=#2EE6A8&color_dots=#152238,#14533f,#1b8a66,#22b886,#2ee6a8
       - name: push to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
